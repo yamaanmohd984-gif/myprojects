@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="/image/logo.png" type="image/png" sizes="512x512">
+<link rel="apple-touch-icon" href="/image/logo.png">
+<title>Burger Stoppage Moradabad | Burgers, Fries &amp; Shakes | Order Direct</title>
+<meta name="description" content="Burger Stoppage, Moradabad's fast-food chain since 2016. Outlets at Line Par, MDA Colony, Civil Lines, Majhola and Khushalpur. Order direct on WhatsApp, franchise available.">
+<link href="https://fonts.googleapis.com/css2?family=Norican&family=Poppins:wght@400;500;700;800;900&family=Raleway:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--red:#1e1e1e;--amber:#f54804;--cream:#fffdde;--card:#191725;--text:#f0b851;--muted:#aca28b;--line:#311b1b1f;color-scheme:dark;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 112px)}
+*{box-sizing:border-box}
+body{margin:0;font-size:14px;font-family:Poppins,sans-serif;background:var(--cream);color:var(--text)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#0d0d0d;z-index:60}
+a{text-decoration:none;color:inherit}
+img,svg{max-width:100%}
+/* grid */
+.container{max-width:1140px;margin:0 auto;padding:0 15px}
+.row{display:flex;flex-wrap:wrap;margin:0 -12px}
+.row>*{padding:0 12px;width:100%}
+.col-6{width:50%}
+@media(min-width:768px){.col-md-4{width:33.333%}.col-md-6{width:50%}}
+@media(min-width:992px){.col-lg-4{width:33.333%}.col-lg-6{width:50%}}
+.main-section{padding:90px 0}
+.bg-color{background:var(--red);color:#fff}
+/* header */
+header{position:fixed;top:0;left:0;right:0;z-index:50;background:#070402;padding-top:env(safe-area-inset-top,0px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font-family:Norican,cursive;font-size:34px;color:var(--amber)}
+nav{display:flex;gap:26px}
+nav a{color:#fff;font-weight:500;font-size:15px}
+nav a:hover{color:var(--amber)}
+.tools{display:flex;align-items:center;gap:10px}
+.cart-btn,.menu-btn{background:var(--amber);color:#111;border:0;border-radius:50px;font:700 14px Raleway,sans-serif;padding:9px 16px;cursor:pointer}
+.menu-btn{display:none;background:transparent;color:#fff;font-size:24px;padding:0 6px}
+@media(max-width:768px){.menu-btn{display:block}nav{display:none;position:absolute;top:100%;left:0;right:0;background:#0d0d0d;flex-direction:column;padding:10px 20px 24px;gap:14px}nav.open{display:flex}}
+@media(min-width:769px){nav{gap:20px}}
+/* hero */
+.top-header{position:relative;color:#fff;padding:150px 0 70px;overflow:hidden;background:radial-gradient(circle at 75% 40%,#ee4b00 0,transparent 48%),radial-gradient(circle at 8% 95%,#ff3c00 0,transparent 45%),linear-gradient(135deg,#3f3737,#4d2b2b)}
+.top-header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:34px;background:repeating-conic-gradient(#f2efe8 0 25%,#111 0 50%) 0 0/17px 17px;opacity:.9}
+.banner-detail h5{font-family:Norican,cursive;font-size:60px;font-weight:400;color:var(--amber);margin:0 0 10px}
+.banner-detail h1{font-size:clamp(44px,8.5vw,92px);line-height:.98;font-weight:900;margin:0 0 24px}
+.btn{display:inline-block;border:0;border-radius:50px;padding:12px 32px;font:600 16px Raleway,sans-serif;cursor:pointer;margin:8px 8px 0 0}
+.button-1{background:#98ad94;color:#000}.button-2{background:var(--amber);color:#111}
+.banner-img{display:flex;justify-content:center}
+.circle{width:min(340px,80vw);aspect-ratio:1;border-radius:50%;overflow:hidden;background:var(--amber);display:grid;place-items:center;font-size:0;box-shadow:0 0 0 14px #ffffff22}
+.circle img{width:100%;height:100%;object-fit:cover;transform:scale(1.3)}
+@keyframes float{50%{transform:translateY(-14px)}}
+.tagline{margin:18px 0 0;font-size:16px;max-width:460px}
+/* info strip */
+.strip{background:var(--card);border-bottom:1px solid var(--line)}
+.strip .row{padding:22px 0;text-align:center}
+.strip b{display:block;font-family:Raleway,sans-serif;color:var(--amber)}
+.strip span{color:var(--muted)}
+.tick{background:var(--amber);color:#111;overflow:hidden;white-space:nowrap;padding:12px 0;font:700 15px Raleway,sans-serif}
+.tick div{display:inline-block;padding-left:100%;animation:tick 30s linear infinite}
+@keyframes tick{to{transform:translateX(-100%)}}
+/* headings */
+.heading-section{padding-bottom:50px;text-align:center}
+.heading-section h3{font:400 30px Norican,cursive;color:var(--amber);margin:0}
+.heading-section h2{font:800 clamp(28px,5vw,44px) Raleway,sans-serif;margin:0 0 14px}
+.heading-section span{display:block;width:60px;height:3px;background:var(--amber);margin:0 auto}
+/* menu tabs + cards */
+.tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:-20px 0 28px}
+.tab{border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:50px;padding:9px 18px;font:600 13px Raleway,sans-serif;cursor:pointer}
+.tab.on{background:var(--amber);color:#111;border-color:var(--amber)}
+#menuGrid{margin:0 -6px}#menuGrid>*{padding:0 6px}
+.famous-product{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;margin-bottom:12px;height:calc(100% - 12px);transition:transform .25s,border-color .25s}
+.famous-product:hover{transform:translateY(-4px);border-color:var(--amber)}
+.pbody{padding:12px 14px 14px}
+.famous-product .tag{font-size:12px;font-weight:700;color:var(--amber);letter-spacing:1px}
+.famous-product h3{font:600 16px Poppins,sans-serif;line-height:1.25;margin:4px 0 6px}
+.famous-product p{margin:0 0 10px;color:var(--muted);font-size:12px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.famous-product .pic{font-size:60px;text-align:center;padding:18px 0 4px}
+.price{display:flex;align-items:center;justify-content:space-between}
+.price h4{margin:0;font-size:17px}
+.add{width:36px;height:36px;border-radius:50%;border:1px solid var(--amber);background:transparent;color:var(--amber);font-size:20px;cursor:pointer}
+.add:hover{background:var(--amber);color:#111}
+@media(min-width:768px){.famous-product h3{font-size:19px}.famous-product p{font-size:13px}.pbody{padding:16px 18px 18px}.add{width:42px;height:42px}}
+/* order options */
+.opt{background:var(--card);border:2px dashed var(--amber);border-radius:16px;padding:28px 22px;text-align:center;color:var(--text);margin-bottom:24px;height:calc(100% - 24px)}
+.opt.primary{border-style:solid;box-shadow:0 8px 28px #0006}
+.opt h3{font:700 20px Raleway,sans-serif;margin:8px 0}
+.opt p{color:var(--muted);margin:0 0 16px;min-height:42px}
+.opt .ico{font-size:40px}
+.opt .btn{margin:0;width:100%}
+.b-red{background:#1dff43;color:#111111}.b-zom{background:#a50512;color:#fff}.b-swg{background:#eb6a00;color:#fff}
+.badge{display:inline-block;background:var(--amber);color:#111;font:700 11px Raleway,sans-serif;border-radius:50px;padding:3px 10px;letter-spacing:.5px}
+.save{font:800 clamp(18px,3vw,24px) Raleway,sans-serif;text-align:center;margin:-20px 0 34px;color:var(--amber)}
+/* pitch cards */
+.about-div{border:2px dotted var(--amber);border-radius:10px 0;padding:18px;text-align:center;margin-bottom:20px;height:calc(100% - 20px)}
+.about-div i{font-style:normal;font-size:34px}
+.about-div b{display:block;font-family:Raleway,sans-serif;color:var(--amber);margin:6px 0 4px;font-size:16px}
+.about-div p{margin:0;font-size:14px}
+/* map + outlets */
+.mapbox{border-radius:20px;overflow:hidden;border:1px solid var(--line);min-height:340px;background:var(--card);height:100%}
+.mapbox iframe{width:100%;height:100%;min-height:340px;border:0;display:block}
+.mapinfo{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;height:100%}
+.mapinfo h3{font:800 24px Raleway,sans-serif;margin:0 0 12px}
+.mapinfo p{margin:8px 0;color:var(--muted)}
+.mapinfo .btn{margin:14px 10px 0 0}
+.out{border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:10px;cursor:pointer;transition:border-color .2s}
+.out.on{border-color:var(--amber);background:#9be5641a}
+.out b{display:block;font:700 16px Raleway,sans-serif}
+.out span{display:block;color:var(--muted);font-size:13px;margin:3px 0 8px}
+.oa{display:flex;flex-wrap:wrap;gap:8px}
+.oa a{font:600 12px Raleway,sans-serif;border:1px solid var(--line);border-radius:50px;padding:6px 12px}
+.oa a:hover{border-color:var(--amber);color:var(--amber)}
+.about p{font-size:15px;line-height:1.85;margin:0 0 14px}
+.about p b{color:var(--text)}
+.frbig{font:900 clamp(26px,5vw,38px) Raleway,sans-serif;color:var(--amber);margin:6px 0 4px}
+/* reviews */
+.src{background:#ffffff10;border:2px dashed var(--amber);border-radius:16px;padding:24px;text-align:center;margin-bottom:24px;height:calc(100% - 24px)}
+.src .ico{font-size:36px}.src h3{font:700 20px Raleway,sans-serif;margin:6px 0 8px}.src p{margin:0 0 14px;font-size:13px;opacity:.9}
+.rcard{background:var(--card);color:var(--text);border-radius:20px;padding:24px;margin-bottom:24px;height:calc(100% - 24px)}
+.stars{color:#f5a623;letter-spacing:2px;font-size:18px}
+.rcard p{margin:10px 0 14px;line-height:1.7}.rcard small{color:var(--muted)}
+.empty-rev{text-align:center;padding:6px 0 0;opacity:.92}
+/* footer */
+footer{background:#0a0a0a;color:#fff;padding:70px 0 0}
+footer h2{font:800 clamp(24px,4vw,34px) Raleway,sans-serif;margin:0 0 10px}
+footer h4{font:400 28px Norican,cursive;color:var(--amber);margin:30px 0 14px}
+footer p{margin:6px 0}
+footer ul{list-style:none;padding:0;margin:0}footer li{margin:6px 0}
+footer td{padding:3px 12px 3px 0}
+footer a:hover{color:var(--amber)}
+.copyright{border-top:1px solid #ffffff33;margin-top:46px;padding:20px 0 28px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;color:#ffffffcc}
+/* cart drawer */
+.ov{position:fixed;inset:0;background:#000a;z-index:70;opacity:0;pointer-events:none;transition:.25s}
+.ov.open{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(430px,100%);background:var(--cream);z-index:80;transform:translateX(100%);transition:.28s;display:flex;flex-direction:column;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+.drawer.open{transform:none}
+.d-head{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;background:#0d0d0d;color:#fff;border-bottom:2px solid var(--amber)}
+.d-head h3{margin:0;font:700 20px Raleway,sans-serif}
+.d-head button{background:none;border:0;color:#fff;font-size:28px;cursor:pointer}
+.d-body{flex:1;overflow:auto;padding:16px 20px}
+.line{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.qty{display:flex;align-items:center;gap:8px}
+.qty button{width:28px;height:28px;border-radius:50%;border:1px solid var(--amber);background:transparent;color:var(--text);cursor:pointer;font-size:16px}
+.empty{color:var(--muted);text-align:center;padding:30px 0}
+.total{display:flex;justify-content:space-between;font-weight:700;font-size:18px;margin:14px 0}
+.field{width:100%;padding:11px 12px;margin:0 0 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--text);font:14px Poppins,sans-serif}
+.msg{color:#ff6b6b;font-size:13px;min-height:18px;margin:0 0 8px}
+.note{font-size:12px;color:var(--muted);margin:8px 0 0;text-align:center}
+/* header social icons */
+.social-row{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;padding:6px 10px 8px;background:#161616}
+.social-row a{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;color:#fff;font:800 12px Raleway,sans-serif;transition:transform .2s}
+.social-row a:hover{transform:scale(1.18)}
+.social-row svg{width:17px;height:17px}
+.ig{background:linear-gradient(45deg,#f9ce34,#ee2a7b,#6228d7)}.fb{background:#1877f2}.wa{background:#25d366}.cl{background:#0a84ff}.em{background:#ea4335}.zm{background:#e23744}.sw{background:#fc8019}.jd{background:#1f6fd1}
+/* floating WhatsApp button */
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:55;display:flex;align-items:center;gap:8px;background:#25d366;color:#fff;font:700 14px Raleway,sans-serif;padding:12px 18px;border-radius:50px;box-shadow:0 8px 24px #0008}
+.fab svg{width:20px;height:20px}
+/* scroll reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.circle,.tick div{animation:none}.rv{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container bar">
+    <a class="brand" href="#top">Burger Stoppage</a>
+    <nav id="nav">
+      <a href="#top">Home</a><a href="#menu">Menu</a><a href="#order">Order</a><a href="#location">Outlets</a><a href="#reviews">Reviews</a><a href="#franchise">Franchise</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="tools">
+      <button class="cart-btn" id="openCart">🛒 Cart (<span id="count">0</span>)</button>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+    </div>
+  </div>
+  <div class="social-row">
+    <a class="ig" href="https://www.instagram.com/burgerstoppage/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff" stroke="none"/></svg></a>
+    <a class="fb" data-link="facebook" href="https://www.google.com/search?q=Burger+Stoppage+Moradabad+Facebook" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" fill="#fff"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4v2H7v4h3v6h4v-6h3l1-4h-4V8.5c0-.4.2-.5.5-.5z"/></svg></a>
+    <a class="wa" id="waIcon" href="#" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path d="M9 8c0 3.5 3.5 7 7 7l1.5-2-2.5-1.3-1 .8c-1-.4-2.1-1.5-2.5-2.5l.8-1L10.5 6.5z" fill="#fff" stroke="none"/></svg></a>
+    <a class="cl" href="tel:+919105065065" aria-label="Call" title="Call"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></a>
+    <a class="em" href="mailto:burger.stoppage@gmail.com" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a>
+    <a class="zm" data-link="zomato" href="https://www.google.com/search?q=Burger+Stoppage+Moradabad+Zomato" target="_blank" rel="noopener" aria-label="Zomato" title="Zomato">Z</a>
+    <a class="sw" data-link="swiggy" href="https://www.google.com/search?q=Burger+Stoppage+Moradabad+Swiggy" target="_blank" rel="noopener" aria-label="Swiggy" title="Swiggy">S</a>
+    <a class="jd" data-link="justdial" href="https://www.google.com/search?q=Burger+Stoppage+Moradabad+Justdial" target="_blank" rel="noopener" aria-label="Justdial" title="Justdial">JD</a>
+  </div>
+</header>
+
+<section class="top-header" id="top">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-6">
+        <div class="banner-detail">
+          <h5>Stop. Eat. Repeat.</h5>
+          <h1>BURGER<br>STOPPAGE</h1>
+          <p class="tagline">Moradabad's fast-food stop since 2016, now at five locations across the city.</p>
+          <a href="#order" class="btn button-1">Order Now</a>
+          <a href="#menu" class="btn button-2">Full Menu</a>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="banner-img"><div class="circle"><img src="/image/logo.png" alt="Burger Stoppage logo"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="strip">
+  <div class="container">
+    <div class="row">
+      <div class="col-6 col-md-4"><b>🏁 Since 2016</b><span>Moradabad's own brand</span></div>
+      <div class="col-6 col-md-4"><b>📍 5 Locations</b><span>Across the city</span></div>
+      <div class="col-md-4"><b>🏪 Franchise Available</b><span>Own a Burger Stoppage</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="tick" aria-hidden="true"><div>🍔 Burgers &nbsp;•&nbsp; 🍟 Fries &amp; Sides &nbsp;•&nbsp; 🥤 Shakes &amp; Drinks &nbsp;•&nbsp; 📍 Line Par · MDA Colony · Civil Lines · Majhola · Khushalpur &nbsp;•&nbsp; 🏪 Franchise Available &nbsp;•&nbsp; 💸 Order direct, 0% commission &nbsp;•&nbsp;</div></div>
+
+
+<section class="main-section" id="menu">
+  <div class="container">
+    <div class="heading-section"><h3>Our Menu</h3><h2>Pick Your Stop</h2><span></span></div>
+    <div class="tabs" id="tabs"></div>
+    <div class="row" id="menuGrid"></div>
+  </div>
+</section>
+
+<section class="main-section bg-color" id="order">
+  <div class="container">
+    <div class="heading-section"><h3>How would you like to order?</h3><h2>Pick Your Way to Order</h2><span></span></div>
+    <p class="save">Order Direct &amp; Save! 0% Commission = Lower Prices for You.</p>
+    <div class="row">
+      <div class="col-lg-4">
+        <div class="opt primary">
+          <span class="badge">BEST PRICE · 0% COMMISSION</span>
+          <div class="ico">🛍️</div>
+          <h3>Order on WhatsApp</h3>
+          <p>Build your cart here, or pick your nearest outlet on our WhatsApp order page.</p>
+          <button class="btn b-red" id="orderDirect">🛍️  Order Direct via WhatsApp</button>
+          <a class="btn button-1" style="margin-top:10px" href="order.html">Order by Outlet →</a>
+        </div>
+      </div>
+      <div class="col-lg-4">
+        <div class="opt">
+          <div class="background image"><img src="/images/Zomato.png" alt=""></div>
+          <p>Prefer the Zomato app? Order from our verified page.</p>
+          <a class="btn b-zom" data-link="zomato" target="_blank" rel="noopener" href="https://www.google.com/search?q=Burger+Stoppage+Moradabad+Zomato">Order on Zomato</a>
+        </div>
+      </div>
+      <div class="col-lg-4">
+        <div class="opt">
+          <div class="background image"><img src="/images/swigy.png" alt=""></div>
+          <p>Use Swiggy offers and live tracking on our Swiggy page.</p>
+          <a class="btn b-swg" data-link="swiggy" target="_blank" rel="noopener" href="https://www.google.com/search?q=Burger+Stoppage+Moradabad+Swiggy">Order on Swiggy</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="main-section" id="why">
+  <div class="container">
+    <div class="heading-section"><h3>Direct is Better</h3><h2>Why Order Direct?</h2><span></span></div>
+    <div class="row">
+      <div class="col-md-4"><div class="about-div bg-color"><i>💸</i><b>Zero Platform Commission</b><p>No 20–25% aggregator cut. The savings go back into lower prices for you.</p></div></div>
+      <div class="col-md-4"><div class="about-div bg-color"><i>📍</i><b>Pick Your Outlet</b><p>Choose the outlet nearest to you and your order goes straight to that team on WhatsApp.</p></div></div>
+      <div class="col-md-4"><div class="about-div bg-color"><i>⚡</i><b>One Tap, Ready Order</b><p>Select items, tap once, and a ready-made order reaches us. No back-and-forth chats.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="main-section" id="location" style="background:var(--card)">
+  <div class="container">
+    <div class="heading-section"><h3>Find Us</h3><h2>Our Outlets in Moradabad</h2><span></span></div>
+    <div class="row">
+      <div class="col-lg-6" style="margin-bottom:24px"><div class="mapbox"><iframe id="mapFrame" title="Burger Stoppage on Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src=""></iframe></div></div>
+      <div class="col-lg-6" style="margin-bottom:24px"><div class="mapinfo"><h3>📍 Tap an outlet to see it on the map</h3><div id="outList"></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="main-section bg-color" id="reviews">
+  <div class="container">
+    <div class="heading-section"><h3>Customer Love</h3><h2>What Our Customers Say</h2><span></span></div>
+    <div class="row">
+      <div class="col-md-4"><div class="src"><div class="ico">📍</div><h3>Google Reviews</h3><p>Read and write reviews on our Google Maps listing.</p><a class="btn button-1" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Burger+Stoppage+Moradabad">See Google reviews</a></div></div>
+      <div class="col-md-4"><div class="src"><div class="ico">🛵</div><h3>Zomato Reviews</h3><p>See what Zomato customers say about our food.</p><a class="btn button-1" data-link="zomato" target="_blank" rel="noopener" href="https://www.google.com/search?q=Burger+Stoppage+Moradabad+Zomato">See Zomato reviews</a></div></div>
+      <div class="col-md-4"><div class="src"><div class="ico">🧡</div><h3>Swiggy Reviews</h3><p>Check ratings and feedback on our Swiggy page.</p><a class="btn button-1" data-link="swiggy" target="_blank" rel="noopener" href="https://www.google.com/search?q=Burger+Stoppage+Moradabad+Swiggy">See Swiggy reviews</a></div></div>
+    </div>
+    <div class="row" id="revGrid"></div>
+  </div>
+</section>
+
+<section class="main-section" id="franchise">
+  <div class="container">
+    <div class="heading-section"><h3>Grow With Us</h3><h2>Franchise Opportunity</h2><span></span></div>
+    <div class="row">
+      <div class="col-lg-6" style="margin:0 auto"><div class="mapinfo" style="text-align:center">
+        <h3>🏪 Own a Burger Stoppage</h3>
+        <p>Join a Moradabad fast-food brand that has been serving since 2016.</p>
+        <div class="frbig">₹5 – ₹10 Lakh</div>
+        <p>Approximate franchise investment range</p>
+        <a class="btn b-red" id="frWa" target="_blank" rel="noopener" href="#">Franchise Enquiry on WhatsApp</a>
+        <a class="btn button-1" href="tel:+919105064064">📞 +91 91050 64064</a>
+        <p style="font-size:12px;margin-top:16px">Investment range is indicative. Final terms are shared on enquiry.</p>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="container">
+    <h2>Stop. Eat. Repeat.<br>Burger Stoppage, Moradabad.</h2>
+    <div class="row">
+      <div class="col-md-4">
+        <h4>Quick Links</h4>
+        <ul><li><a href="#top">Home</a></li><li><a href="#about">About Us</a></li><li><a href="#menu">Menu</a></li><li><a href="order.html">Order by Outlet</a></li><li><a href="#franchise">Franchise</a></li></ul>
+        <h4>Outlets</h4>
+        <ul><li>Line Par, Laxmi Nagar</li><li>MDA Colony, Deen Dayal Nagar-I</li><li>Civil Lines</li><li>Majhola</li><li>Khushalpur, Delhi Road</li></ul>
+      </div>
+      <div class="col-md-4">
+        <h4>Contact Us</h4>
+        <ul>
+          <li>📞 <a href="tel:+9109105065065">+91 91050 65065</a> (Main / Line Par)</li>
+          <li>📞 <a href="tel:+918171842927">+91 81718 42927</a> (MDA outlet)</li>
+          <li>🏪 <a href="tel:+919105064064">+91 91050 64064</a> (Franchise)</li>
+          <li>✉️ <a href="mailto:burger.stoppage@gmail.com">burger.stoppage@gmail.com</a></li>
+        </ul>
+        <h4>FSSAI</h4>
+        <p>MDA Outlet: 12720060000454</p>
+        <p>Civil Lines Outlet: 22724719000481</p>
+      </div>
+      <div class="col-md-4">
+        <h4>Follow Us</h4>
+        <ul>
+          <li><a target="_blank" rel="noopener" href="https://www.instagram.com/burgerstoppage/">Instagram @burgerstoppage</a></li>
+          <li><a data-link="facebook" target="_blank" rel="noopener" href="https://www.google.com/search?q=Burger+Stoppage+Moradabad+Facebook">Facebook</a></li>
+          <li><a data-link="zomato" target="_blank" rel="noopener" href="https://www.google.com/search?q=Burger+Stoppage+Moradabad+Zomato">Zomato</a></li>
+          <li><a data-link="swiggy" target="_blank" rel="noopener" href="https://www.google.com/search?q=Burger+Stoppage+Moradabad+Swiggy">Swiggy</a></li>
+          <li><a data-link="justdial" target="_blank" rel="noopener" href="https://www.google.com/search?q=Burger+Stoppage+Moradabad+Justdial">Justdial</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright"><span>© Burger Stoppage, Moradabad. All rights reserved.</span><span>Order direct for the best price</span></div>
+  </div>
+</footer>
+
+<a class="fab" id="fab" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path d="M9 8c0 3.5 3.5 7 7 7l1.5-2-2.5-1.3-1 .8c-1-.4-2.1-1.5-2.5-2.5l.8-1L10.5 6.5z" fill="#fff" stroke="none"/></svg>Order Direct via WhatsApp</a>
+
+<div class="ov" id="ov"></div>
+<aside class="drawer" id="drawer" aria-label="Your cart">
+  <div class="d-head"><h3>Your Cart</h3><button id="closeCart" aria-label="Close">×</button></div>
+  <div class="d-body">
+    <div id="lines"></div>
+    <div class="total"><span>Total</span><span id="total">₹0</span></div>
+    <input class="field" id="fName" placeholder="Your name" autocomplete="name">
+    <input class="field" id="fPhone" placeholder="Phone number" inputmode="tel" autocomplete="tel">
+    <textarea class="field" id="fAddr" rows="3" placeholder="Full delivery address (house no., landmark)"></textarea>
+    <input class="field" id="fNote" placeholder="Note (optional): less spicy, extra cheese…">
+    <p class="msg" id="msg"></p>
+    <button class="btn b-red" style="width:100%;margin:0" id="send">Place Order on WhatsApp</button>
+    <p class="note">Your order opens in WhatsApp and goes straight to the restaurant.</p>
+  </div>
+</aside>
+<section class="main-section" id="about" style="background:var(--card)">
+  <div class="container">
+    <div class="heading-section"><h3>Our Story</h3><h2>About Burger Stoppage</h2><span></span></div>
+    <div class="row">
+      <div class="col-lg-6" style="margin:0 auto"><div class="mapinfo about">
+        <p><b>Burger Stoppage started in Moradabad in 2016</b> with a simple idea: a quick, satisfying fast-food stop that fits every pocket and every mood.</p>
+        <p>What began as one outlet has grown into a local fast-food chain. Today you can find us at <b>Line Par, MDA Colony, Civil Lines, Majhola and Khushalpur (Delhi Road)</b>, run by a local team that knows this city and its taste.</p>
+        <p>We believe good fast food should be hot, fresh and reliable at every outlet. Dine in, take away, or order on WhatsApp, Zomato and Swiggy.</p>
+        <p>Our brand is also growing through a <b>franchise model</b> for people who want to start their own fast-food business with a name Moradabad already knows.</p>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<script>
+/* ===== EDIT THESE ===== */
+var WA_NUMBER = "919105065065";   // main WhatsApp: 91 + 10 digit, bina + ya space ke
+var FR_NUMBER = "919012030202";   // franchise enquiry number
+var LINKS = {facebook:"", zomato:"", swiggy:"", justdial:""}; // exact page links (khaali ho to Google search chalega)
+var OUTLETS = [
+  {name:"Line Par Outlet", addr:"Chiriya Tola, Near Mata Mandir, Line Par, Laxmi Nagar, Moradabad 244001", phone:"918267808080"},
+  {name:"MDA Colony Outlet", addr:"Sri Sai Mandir Road, MDA Colony, Deen Dayal Nagar-I, Moradabad 244105", phone:"918171842927"},
+  {name:"Civil Lines Outlet", addr:"Civil Lines, Moradabad", phone:"919105065065"},
+  {name:"Majhola Outlet", addr:"Majhola, Moradabad", phone:"919105065065"},
+  {name:"Khushalpur Outlet (Delhi Road)", addr:"Opposite Mahilal Public School, Khushalpur, Delhi Road, Moradabad", phone:"919012030202"}
+];
+var CATS = ["All","Burgers","Fries & Sides","Shakes & Drinks"];
+var MENU = [ // SAMPLE MENU AUR PRICES: owner se asli menu lekar badlein. Photo ke liye img:"images/naam.jpg" jodein
+ {id:1,name:"Cheese Lava Burger",desc:"Molten cheese centre in a crispy golden patty.",price:99,emoji:"🍔",tag:"BESTSELLER",img:"https://i.pinimg.com/736x/64/b1/ea/64b1ea7ba6f181496a924b7f3d107dfa.jpg"},
+  {id:2,name:"Punjabi Gabru Burger",desc:"Desi masala tikki with tangy Punjabi chutney.",price:89,emoji:"🌶️",tag:"DESI SPECIAL",img:"https://i.pinimg.com/1200x/a0/8e/82/a08e8257e207b2ef3966a27bf88bf5c1.jpg"},
+  {id:3,name:"Chicken Mighty Cheese 2.0",desc:"Crispy chicken, double cheese and house sauce.",price:149,emoji:"🍗",tag:"NEW 2.0",img:"https://i.pinimg.com/736x/2d/73/4c/2d734c6267a74a7f4c6d5fb44224be59.jpg"},
+  {id:4,name:"Kulhad Special Pizza",desc:"Loaded cheesy pizza served in a kulhad.",price:129,emoji:"🍕",tag:"KULHAD",img:"https://i.pinimg.com/736x/a5/0b/99/a50b995e720c3994bd8f5a91de5f0c8c.jpg"},
+  {id:5,name:"Peri Peri Fries",desc:"Crispy fries tossed in spicy peri peri masala.",price:79,emoji:"🍟",tag:"SIDE",img:"https://i.pinimg.com/736x/67/51/4d/67514d8b588b60f281d479f0391a6706.jpg"},
+  {id:6,name:"Veg Momos",desc:"Steamed momos with spicy red chutney.",price:60,emoji:"🥟",tag:"SNACK",img:"https://i.pinimg.com/736x/fe/c3/b3/fec3b34d5edb094554ed761c0d6f9d17.jpg"},
+  {id:7,name:"Special Doomsday Burger",desc:"Crispy tikki tossed in spicy peri peri masala.",price:79,emoji:"🍟",tag:"SIDE",img:"https://i.pinimg.com/736x/21/06/07/210607cc9a1410a42d831929c7659555.jpg"},
+  {id:8,name:"fried Veg Momos",desc:"fried momos with spicy red chutney.",price:60,emoji:"🥟",tag:"SNACK",img:"https://i.pinimg.com/736x/8d/16/33/8d1633d85a3d67902c81cf7ca454ae6a.jpg"}
+];
+/* ====================== */
+var cart = {}, curCat = "All";
+function $(id){return document.getElementById(id)}
+function money(n){return "₹" + n}
+function waOK(){return !/X/.test(WA_NUMBER)}
+function dirURL(o){return "https://www.google.com/maps/dir/?api=1&destination="+encodeURIComponent("Burger Stoppage "+o.addr)}
+
+/* custom page links */
+Object.keys(LINKS).forEach(function(k){if(LINKS[k]) Array.prototype.forEach.call(document.querySelectorAll('[data-link="'+k+'"]'),function(a){a.href = LINKS[k]})});
+
+/* outlets + map */
+$("outList").innerHTML = OUTLETS.map(function(o,i){
+  return '<div class="out'+(i?'':' on')+'" data-out="'+i+'"><b>'+o.name+'</b><span>'+o.addr+'</span><div class="oa"><a href="tel:+'+o.phone+'">📞 Call</a><a target="_blank" rel="noopener" href="https://wa.me/'+o.phone+'">💬 WhatsApp</a><a target="_blank" rel="noopener" href="'+dirURL(o)+'">🧭 Directions</a></div></div>';
+}).join("");
+function setOutlet(i){
+  $("mapFrame").src = "https://www.google.com/maps?q="+encodeURIComponent("Burger Stoppage "+OUTLETS[i].addr)+"&output=embed";
+  Array.prototype.forEach.call(document.querySelectorAll(".out"),function(el,j){el.classList.toggle("on",j===i)});
+}
+setOutlet(1);
+
+/* menu */
+$("tabs").innerHTML = CATS.map(function(c){return '<button class="tab'+(c==="All"?' on':'')+'" data-cat="'+c+'">'+c+'</button>'}).join("");
+function drawMenu(){
+  $("menuGrid").innerHTML = MENU.filter(function(m){return curCat==="All"||m.cat===curCat}).map(function(m){
+    var pic = m.img ? '<img class="pimg" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block" src="'+m.img+'" alt="'+m.name+'" loading="lazy">' : '<div class="pic">'+m.emoji+'</div>';
+    return '<div class="col-6 col-md-4"><div class="famous-product">'+pic+'<div class="pbody"><div class="tag">'+m.tag+'</div><h3>'+m.name+'</h3><p>'+m.desc+'</p><div class="price"><h4>'+money(m.price)+'</h4><button class="add" data-add="'+m.id+'" aria-label="Add '+m.name+'">+</button></div></div></div></div>';
+  }).join("");
+}
+drawMenu();
+
+function render(){
+  var ids = Object.keys(cart), n = 0, t = 0, h = "";
+  ids.forEach(function(id){
+    var m = MENU.filter(function(x){return x.id == id})[0], q = cart[id];
+    n += q; t += q * m.price;
+    h += '<div class="line"><div><b>'+m.name+'</b><br><small>'+money(m.price)+' each</small></div><div class="qty"><button data-dec="'+id+'">−</button><span>'+q+'</span><button data-inc="'+id+'">+</button></div><b>'+money(q*m.price)+'</b></div>';
+  });
+  $("lines").innerHTML = h || '<div class="empty">Your cart is empty. Add something tasty! 🍔</div>';
+  $("count").textContent = n; $("total").textContent = money(t);
+}
+function openCart(o){$("drawer").classList.toggle("open",o);$("ov").classList.toggle("open",o)}
+function change(id,d){cart[id] = (cart[id]||0) + d; if(cart[id] <= 0) delete cart[id]; render()}
+
+document.addEventListener("click", function(e){
+  var t = e.target;
+  if(t.dataset.cat){curCat = t.dataset.cat; Array.prototype.forEach.call(document.querySelectorAll(".tab"),function(b){b.classList.toggle("on",b===t)}); drawMenu()}
+  if(t.dataset.add){change(t.dataset.add,1);var b=$("openCart");b.style.transform="scale(1.12)";setTimeout(function(){b.style.transform=""},160)}
+  if(t.dataset.inc) change(t.dataset.inc,1);
+  if(t.dataset.dec) change(t.dataset.dec,-1);
+  var oEl = t.closest && t.closest("[data-out]");
+  if(oEl && !t.closest("a")) setOutlet(+oEl.dataset.out);
+});
+$("openCart").onclick = function(){openCart(true)};
+$("orderDirect").onclick = function(){openCart(true)};
+$("closeCart").onclick = $("ov").onclick = function(){openCart(false)};
+$("menuBtn").onclick = function(){$("nav").classList.toggle("open")};
+$("nav").onclick = function(){$("nav").classList.remove("open")};
+
+/* ===== REVIEWS: asli reviews yahan paste karein (customer ki permission ke saath) ===== */
+var REVIEWS = [
+  // {name:"Customer name", source:"Google", stars:5, text:"Review text", date:"Dec 2026"}
+];
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+(function(){
+  var g = $("revGrid");
+  if(!REVIEWS.length){g.innerHTML = '<div class="col-12"><p class="empty-rev">Enjoyed your order? Leave us a review on Google, Zomato or Swiggy and it will show up here soon. 🍔</p></div>'; return}
+  g.innerHTML = REVIEWS.map(function(r){
+    var s = Math.max(1,Math.min(5,r.stars||5));
+    return '<div class="col-md-6 col-lg-4"><div class="rcard"><div class="stars">'+"★".repeat(s)+"☆".repeat(5-s)+'</div><p>“'+esc(r.text)+'”</p><b>'+esc(r.name)+'</b><br><small>via '+esc(r.source)+(r.date?' · '+esc(r.date):'')+'</small></div></div>';
+  }).join("");
+})();
+
+/* scroll reveal */
+(function(){
+  var els = document.querySelectorAll(".opt,.about-div,.rcard,.src,.mapbox,.mapinfo");
+  if(!("IntersectionObserver" in window)) return;
+  var io = new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
+  els.forEach(function(el){el.classList.add("rv");io.observe(el)});
+})();
+
+$("send").onclick = function(){
+  var name = $("fName").value.trim(), phone = $("fPhone").value.trim(), addr = $("fAddr").value.trim(), note = $("fNote").value.trim();
+  var ids = Object.keys(cart), msg = $("msg");
+  if(!ids.length){msg.textContent = "Please add at least one item."; return}
+  if(!name || !addr){msg.textContent = "Please enter your name and delivery address."; return}
+  if(!/^[0-9+\s-]{10,15}$/.test(phone)){msg.textContent = "Please enter a valid phone number."; return}
+  if(!waOK()){msg.textContent = "Demo mode: set the restaurant WhatsApp number in the page code."; return}
+  msg.textContent = "";
+  var total = 0, text = "*New Order | Burger Stoppage*\n\n";
+  ids.forEach(function(id){
+    var m = MENU.filter(function(x){return x.id == id})[0], q = cart[id];
+    total += q * m.price; text += q + " x " + m.name + " = " + money(q*m.price) + "\n";
+  });
+  text += "\n*Total: " + money(total) + "* (delivery charges extra, if any)\n\n*Name:* " + name + "\n*Phone:* " + phone + "\n*Address:* " + addr;
+  if(note) text += "\n*Note:* " + note;
+  var a = document.createElement("a");
+  a.href = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(text);
+  a.target = "_blank"; a.rel = "noopener";
+  document.body.appendChild(a); a.click(); a.remove();
+};
+
+/* WhatsApp links */
+if(waOK()){
+  var base = "https://wa.me/" + WA_NUMBER;
+  $("waIcon").href = base;
+  $("fab").href = base + "?text=" + encodeURIComponent("Hi Burger Stoppage! I'd like to place an order.");
+}
+$("frWa").href = "https://wa.me/" + FR_NUMBER + "?text=" + encodeURIComponent("Hi Burger Stoppage! I'm interested in a franchise. Please share the details.");
+render();
+</script>
+</body>
+</html>

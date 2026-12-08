@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="/image/logo.png" type="image/png" sizes="512x512">
+<title>Order on WhatsApp | Burger Stoppage Moradabad</title>
+<meta name="description" content="Choose your nearest Burger Stoppage outlet in Moradabad and send your order straight to WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Norican&family=Poppins:wght@400;500;700;800&family=Raleway:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--red:#1e1e1e;--amber:#9be564;--cream:#121212;--card:#1c1c1c;--text:#f4f0ea;--muted:#aaa49a;--line:#ffffff1f;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+body{margin:0;font:14px Poppins,sans-serif;background:var(--cream);color:var(--text)}
+a{text-decoration:none;color:inherit}
+header{background:#0d0d0d;border-bottom:2px solid var(--amber);position:sticky;top:0;z-index:5}
+.bar{max-width:760px;margin:0 auto;padding:12px 15px;display:flex;justify-content:space-between;align-items:center}
+.brand{font:34px Norican,cursive;color:var(--amber)}
+.back{font:600 13px Raleway,sans-serif;border:1px solid var(--line);border-radius:50px;padding:8px 14px}
+main{max-width:760px;margin:0 auto;padding:26px 15px 120px}
+h1{font:800 clamp(26px,5vw,36px) Raleway,sans-serif;margin:0 0 6px}
+.sub{color:var(--muted);margin:0 0 26px}
+h2{font:700 18px Raleway,sans-serif;margin:30px 0 12px;color:var(--amber)}
+.outs{display:grid;gap:10px}
+.o{border:2px solid var(--line);background:var(--card);border-radius:14px;padding:14px 16px;cursor:pointer}
+.o.on{border-color:var(--amber);background:#9be5641a}
+.o b{display:block;font:700 16px Raleway,sans-serif}.o span{color:var(--muted);font-size:13px}
+.item{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:10px}
+.item .e{font-size:30px}.item .n{flex:1}.item .n b{display:block}.item .n span{color:var(--muted);font-size:13px}
+.qty{display:flex;align-items:center;gap:10px}
+.qty button{width:32px;height:32px;border-radius:50%;border:1px solid var(--amber);background:transparent;color:var(--text);font-size:18px;cursor:pointer}
+.qty span{min-width:18px;text-align:center}
+.field{width:100%;padding:12px;margin:0 0 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--text);font:14px Poppins,sans-serif}
+.bar2{position:fixed;left:0;right:0;bottom:0;background:#0d0d0d;border-top:2px solid var(--amber);padding:12px 15px calc(12px + env(safe-area-inset-bottom,0px))}
+.bar2>div{max-width:760px;margin:0 auto;display:flex;gap:12px;align-items:center;justify-content:space-between}
+.tot{font:800 20px Raleway,sans-serif}.tot small{display:block;font:400 12px Poppins,sans-serif;color:var(--muted)}
+.go{background:#25d366;color:#fff;border:0;border-radius:50px;padding:14px 22px;font:700 15px Raleway,sans-serif;cursor:pointer}
+.msg{color:#ff6b6b;font-size:13px;min-height:18px;margin:4px 0 0}
+</style>
+</head>
+<body>
+<header><div class="bar"><a class="brand" href="index.html">Burger Stoppage</a><a class="back" href="index.html">← Back to site</a></div></header>
+<main>
+  <h1>Order on WhatsApp</h1>
+  <p class="sub">Choose your outlet, pick your items, and your order goes straight to that outlet on WhatsApp.</p>
+
+  <h2>1. Choose your outlet</h2>
+  <div class="outs" id="outs"></div>
+
+  <h2>2. Pick your items</h2>
+  <div id="items"></div>
+
+  <h2>3. Your details</h2>
+  <input class="field" id="fName" placeholder="Your name" autocomplete="name">
+  <input class="field" id="fPhone" placeholder="Phone number" inputmode="tel" autocomplete="tel">
+  <textarea class="field" id="fAddr" rows="3" placeholder="Delivery address (house no., landmark). Leave blank for takeaway."></textarea>
+  <input class="field" id="fNote" placeholder="Note (optional)">
+  <p class="msg" id="msg"></p>
+</main>
+<div class="bar2"><div><div class="tot"><span id="total">₹0</span><small id="cnt">0 items</small></div><button class="go" id="send">Send Order on WhatsApp</button></div></div>
+
+<script>
+/* ===== Ye data index.html wale data jaisa hi rakhein (dono jagah badlein) ===== */
+var OUTLETS = [
+  {name:"Line Par Outlet", addr:"Chiriya Tola, Near Mata Mandir, Line Par, Laxmi Nagar", phone:"9109105065065"},
+  {name:"MDA Colony Outlet", addr:"Sri Sai Mandir Road, MDA Colony, Deen Dayal Nagar-I", phone:"918171842927"},
+  {name:"Civil Lines Outlet", addr:"Civil Lines", phone:"919105065065"},
+  {name:"Majhola Outlet", addr:"Majhola", phone:"919105065065"},
+  {name:"Khushalpur Outlet (Delhi Road)", addr:"Opposite Mahilal Public School, Khushalpur", phone:"919012030202"}
+];
+var MENU = [ // SAMPLE: asli menu aur prices daalein
+  {id:1,name:"Classic Burger",price:60,emoji:"🍔"},
+  {id:2,name:"Cheese Burger",price:80,emoji:"🍔"},
+  {id:3,name:"Double Patty Burger",price:120,emoji:"🍔"},
+  {id:4,name:"Crispy Burger",price:100,emoji:"🍔"},
+  {id:5,name:"Salted Fries",price:60,emoji:"🍟"},
+  {id:6,name:"Peri Peri Fries",price:80,emoji:"🍟"},
+  {id:7,name:"Loaded Fries",price:110,emoji:"🍟"},
+  {id:8,name:"Cold Coffee",price:80,emoji:"🥤"},
+  {id:9,name:"Chocolate Shake",price:90,emoji:"🥤"}
+];
+/* ====================== */
+var cart = {}, out = 0;
+function $(id){return document.getElementById(id)}
+function money(n){return "₹" + n}
+
+function drawOuts(){
+  $("outs").innerHTML = OUTLETS.map(function(o,i){return '<div class="o'+(i===out?' on':'')+'" data-o="'+i+'"><b>'+o.name+'</b><span>'+o.addr+'</span></div>'}).join("");
+}
+function drawItems(){
+  $("items").innerHTML = MENU.map(function(m){
+    return '<div class="item"><div class="e">'+m.emoji+'</div><div class="n"><b>'+m.name+'</b><span>'+money(m.price)+'</span></div><div class="qty"><button data-d="'+m.id+'">−</button><span>'+(cart[m.id]||0)+'</span><button data-i="'+m.id+'">+</button></div></div>';
+  }).join("");
+  var n = 0, t = 0;
+  MENU.forEach(function(m){var q = cart[m.id]||0; n += q; t += q*m.price});
+  $("total").textContent = money(t); $("cnt").textContent = n + (n===1?" item":" items");
+}
+function change(id,d){cart[id] = Math.max(0,(cart[id]||0) + d); drawItems()}
+document.addEventListener("click",function(e){
+  var t = e.target, o = t.closest && t.closest("[data-o]");
+  if(o){out = +o.dataset.o; drawOuts()}
+  if(t.dataset.i) change(t.dataset.i,1);
+  if(t.dataset.d) change(t.dataset.d,-1);
+});
+
+$("send").onclick = function(){
+  var name = $("fName").value.trim(), phone = $("fPhone").value.trim(), addr = $("fAddr").value.trim(), note = $("fNote").value.trim(), msg = $("msg");
+  var lines = MENU.filter(function(m){return cart[m.id]>0});
+  if(!lines.length){msg.textContent = "Please add at least one item."; return}
+  if(!name){msg.textContent = "Please enter your name."; return}
+  if(!/^[0-9+\s-]{10,15}$/.test(phone)){msg.textContent = "Please enter a valid phone number."; return}
+  msg.textContent = "";
+  var o = OUTLETS[out], total = 0, text = "*New Order | Burger Stoppage*\n*Outlet:* " + o.name + "\n\n";
+  lines.forEach(function(m){var q = cart[m.id]; total += q*m.price; text += q + " x " + m.name + " = " + money(q*m.price) + "\n"});
+  text += "\n*Total: " + money(total) + "*\n\n*Name:* " + name + "\n*Phone:* " + phone + "\n*Address:* " + (addr || "Takeaway / dine-in");
+  if(note) text += "\n*Note:* " + note;
+  var a = document.createElement("a");
+  a.href = "https://wa.me/" + o.phone + "?text=" + encodeURIComponent(text);
+  a.target = "_blank"; a.rel = "noopener";
+  document.body.appendChild(a); a.click(); a.remove();
+};
+drawOuts(); drawItems();
+</script>
+</body>
+</html>
